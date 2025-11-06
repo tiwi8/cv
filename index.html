@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nama Anda — CV</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Simple custom styles */
+    :root{--accent:#0d6efd}
+    body{background:#f8f9fa;color:#222}
+    .hero{background:linear-gradient(90deg, rgba(13,110,253,0.06), rgba(13,110,253,0.02));padding:2.5rem;border-radius:.75rem}
+    .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 6px 20px rgba(13,110,253,0.08)}
+    .section-title{font-weight:600;color:var(--accent)}
+    .skill-bar{height:8px;border-radius:999px;background:#e9ecef}
+    .skill-fill{height:100%;border-radius:999px;background:var(--accent)}
+    footer{font-size:.9rem;color:#6c757d}
+    @media (min-width:992px){
+      .hero{padding:3rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <div class="row g-4">
+      <!-- Left column: Profile -->
+      <aside class="col-lg-4">
+        <div class="card p-3">
+          <div class="text-center hero">
+            <img src="wok.jpeg" alt="Avatar" class="avatar mb-3">
+            <h2 class="h4 mb-0">SRI PERTIWI</h2>
+            <p class="text-muted mb-2">Posisi yang diinginkan —Travel Blogger</p>
+            <div class="d-flex justify-content-center gap-2">
+              <a href="#contact" class="btn btn-sm btn-outline-primary">Hubungi</a>
+              <a href="#" class="btn btn-sm btn-primary">Unduh CV</a>
+            </div>
+          </div>
+
+          <hr>
+
+          <div>
+            <h3 class="section-title small mb-2">Pengalaman</h3>
+            <p class="small text-muted">Berpengalaman di bidang content creator dengan konten perjalanan wisata,editor youtube,menulis novel. </p>
+          </div>
+
+          <div class="mt-3">
+            <h3 class="section-title small mb-2">Kontak</h3>
+            <ul class="list-unstyled small">
+              <li><strong>Email:</strong> tiwiper585@gmail.com</li>
+              <li><strong>Telepon:</strong> +62 857-1906-8231</li>
+              <li><strong>Lokasi:</strong> Pandeglang, Indonesia</li>
+              <li><strong>Website:</strong>tiwiblue.com</li>
+            </ul>
+          </div>
+
+          <div class="mt-3">
+            <h3 class="section-title small mb-2">Keahlian</h3>
+            <div class="mb-2">
+              <div class="d-flex justify-content-between small"><span>Reading & Writing</span><span>80%</span></div>
+              <div class="skill-bar mt-1"><div class="skill-fill" style="width:80%"></div></div>
+            </div>
+            <div class="mb-2">
+              <div class="d-flex justify-content-between small"><span> Photographer & Videographer </span><span>90%</span></div>
+              <div class="skill-bar mt-1"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+            <div class="mb-2">
+              <div class="d-flex justify-content-between small"><span>Analytics & Insight Reading</span><span>80%</span></div>
+              <div class="skill-bar mt-1"><div class="skill-fill" style="width:80%"></div></div>
+            </div>
+          </div>
+
+          <div class="mt-3">
+            <h3 class="section-title small mb-2">Bahasa</h3>
+            <ul class="list-unstyled small mb-0">
+              <li>Bahasa Indonesia — Native</li>
+              <li>English </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right column: Experience & Education -->
+      <main class="col-lg-8">
+        <div class="card p-4">
+          <section id="about" class="mb-4">
+            <h2 class="h5 mb-3">About Us</h2>
+            <p class="text-muted">Saya seorang Content Creator berpengalaman yang memiliki komitmen tinggi terhadap kualitas dan konsistensi dalam setiap karya. Saya dikenal sebagai pribadi yang disiplin, rajin, terampil, jujur, bertanggung jawab, dan dapat dipercaya.</p>
+          </section>
+
+          <section id="experience" class="mb-4">
+            <h2 class="h5 mb-3">Pengalaman Kerja</h2>
+            <div>
+              <div class="mb-3">
+                <h3 class="h6 mb-0">Content Creator — Jurnalis</h3>
+                <small class="text-muted">Jan 2019 — Sekarang · Kota</small>
+                <ul class="mt-2 small">
+                  <li>Saya seorang Content Creator berpengalaman yang disiplin, rajin, terampil, jujur, bertanggung jawab, dan dapat dipercaya.</li>
+                  <li>Mengimplementasikan video klien  dengan baik.</li>
+                  <li>Mampu menciptakan konten yang menarik</li>
+                </ul>
+              </div>
+
+              <div class="mb-3">
+                <h3 class="h6 mb-0">Editor photo & video , Jurnalis , dan Planner organizer</h3>
+                <small class="text-muted">Jul 2021 — Nov 2025 · Kota</small>
+                <ul class="mt-2 small">
+                  <li>Membantu membuat planning paket tur.</li>
+                  <li>Mengoptimasi gambar dan visual yang baik.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section id="education" class="mb-4">
+            <h2 class="h5 mb-3">Pendidikan</h2>
+            <div class="mb-3">
+              <h3 class="h6 mb-0">D3 Usaha Perjalanan Wisata— Politeknik Negeri Bali</h3>
+              <small class="text-muted">2024 — Sekarang</small>
+              <p class="small text-muted mb-0">IPK: 3.9 / 3.93 — Kegiatan: UKM English Club, UKM Japan , PAKSI F.O , PAKSI Guiding , English Competition - Speech.</p>
+            </div>
+          </section>
+
+          <section id="projects" class="mb-4">
+            <h2 class="h5 mb-3">Pekerjaan</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-3">
+              <div class="col">
+                <div class="border rounded p-2 small">
+                  <strong>Event Miss Grand Indonesia</strong>
+                  <p class="mb-0 text-muted">sebagai Reservation menyambut , mendata ID Card tamu, memastikan data sesuai dengan tiket.</p>
+                </div>
+              </div>
+              <div class="col">
+                <div class="border rounded p-2 small">
+                  <strong>Event Tourism Olympic</strong>
+                  <p class="mb-0 text-muted">Bergabung Sebagai SIE Guiding dan membuat rundown acara, dan sebagai MC acara  serta memastikan semua berjalan dengan lancar .</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="contact" class="mb-0">
+            <h2 class="h5 mb-3">Hubungi Saya</h2>
+            <form class="row g-2">
+              <div class="col-md-6">
+                <input class="form-control" type="text" placeholder="Nama" aria-label="Nama">
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="email" placeholder="Email" aria-label="Email">
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Pesan" aria-label="Pesan"></textarea>
+              </div>
+              <div class="col-12 text-end">
+                <button type="submit" class="btn btn-primary">Kirim</button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <footer class="mt-3 text-center">
+          <p class="mb-0">© <span id="year"></span> Sri Pertiwi </p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple form behaviour: prevent actual submit for demo
+    document.querySelector('form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Terima kasih! Form demo ini tidak mengirim data. Ganti alert dengan integrasi backend jika perlu.');
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
